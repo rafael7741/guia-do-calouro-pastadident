@@ -10,4 +10,4 @@ formato `- [Título](arquivo.md) — resumo curto`.
 ## Verbetes
 
 <!-- ADICIONE A LINHA DO SEU VERBETE LOGO ABAIXO DESTA LINHA -->
-- [Cantinas: onde comer em cada campus](cantinas.md) — pastel e vitamina no Ipolon I; sábado só no Ipolon II.
+- [Banheiros: informações sobre os banheiros](banheiros-unifil.md) — as melhores informações dos banheiros da unifil.
